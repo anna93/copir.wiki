@@ -12,7 +12,7 @@ The first thing that needs to be done is to create atleast one profile. A profil
 ##Getting file list
 The user must provide a list of files to be copied from source repo to destination repo. This file list can be obtained using Tortoise svn. There are two ways of getting this file list. 
 
-1. Obtain file list while taking svn update
+**1.Obtain file list while taking svn update**
 Navigate to your source repo, take update using the context menu as shown:
 
 ![svn update context](http://i.imgur.com/knvwaYW.png)  
@@ -21,8 +21,27 @@ And copy all the rows from the svn update window:
 
 ![svn Update](http://i.imgur.com/DEkw7Ce.png)
 
-2.Use SVN log to get the file list:
+OR
+
+**2.Use SVN log to get the file list:**
 
 you might want to get the file list using the svn log as well, here is the context menu:
 
 ![SVN log context](http://i.imgur.com/L5WBwOG.png)
+
+In the log window copy the file list as shown:
+
+![SVN Log](http://i.imgur.com/BLAXDcu.png)
+
+## Copying files:
+You might want to save the file list in a text file for future reference, If you do so you can input the file list using the file input provided in the copy tab or you may directly paste the clipboard data on the left list intput as shown:
+
+![file list](http://i.imgur.com/Pgyr4Th.png)
+
+You may choose not to copy a few files. select all the files in the left which you which you would like to copy and move the selected list to the right container:
+
+![copy](http://i.imgur.com/6ALgnAF.png) 
+
+Hit copy and confirm.
+
+Please note that the files which have been deleted in the source cannot be copied and the application will break.
