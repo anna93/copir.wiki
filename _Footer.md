@@ -1,2 +1,3 @@
-&copy;Shekhar Joshi
-licensed under The MIT License (MIT)
+: &copy;Shekhar Joshi :
+
+: licensed under The MIT License (MIT) :
