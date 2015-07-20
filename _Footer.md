@@ -1,3 +1,3 @@
-: &copy;Shekhar Joshi :
+<center> &copy;Shekhar Joshi
 
-: licensed under The MIT License (MIT) :
+licensed under The MIT License (MIT) </center>
