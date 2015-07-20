@@ -8,3 +8,21 @@ At Trendin, svn is used without branching feature and hence we have multiple cod
 ## Creating profiles
 The first thing that needs to be done is to create atleast one profile. A profile is a named storage for a source and a destination path of repositories. For example, you are working on ProjectA and there are three branches i.e dev, test and prod. You need to create a profile say, with name ProjectA - dev to test and give path to development folder as source and path to test as destination. Here is the screen shot showing how to create new profile:
 ![Profile creation](http://i.imgur.com/sS9xPy5.png)
+
+##Getting file list
+The user must provide a list of files to be copied from source repo to destination repo. This file list can be obtained using Tortoise svn. There are two ways of getting this file list. 
+
+1. Obtain file list while taking svn update
+Navigate to your source repo, take update using the context menu as shown:
+
+![svn update context](http://i.imgur.com/knvwaYW.png)  
+
+And copy all the rows from the svn update window:
+
+![svn Update](http://i.imgur.com/DEkw7Ce.png)
+
+2.Use SVN log to get the file list:
+
+you might want to get the file list using the svn log as well, here is the context menu:
+
+![SVN log context](http://i.imgur.com/L5WBwOG.png)
